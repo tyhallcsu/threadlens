@@ -14,6 +14,14 @@ ThreadLens is a local-first workbench for AI conversation search, provider-sessi
 
 Search local conversations across Codex, Claude, Gemini, and Copilot, inspect transcripts, back up session files, and stop destructive work behind dry-run guardrails.
 
+## Review sessions before cleanup
+
+This is the [tyhallcsu fork](https://github.com/tyhallcsu/threadlens). The CI badge above reports [upstream](https://github.com/hanityx/threadlens) results. Check [this fork’s history](https://github.com/tyhallcsu/threadlens/commits/main/) when comparing builds.
+
+1. Check [provider support](docs/PROVIDER_SUPPORT.md) first. The ChatGPT desktop cache is read-only and outside the default search and cleanup workflow.
+2. Use the [workflow guide](docs/WORKFLOWS.md) to preview the affected sessions. Compare the provider, workspace and date range with your intended selection.
+3. Back up the selected files before cleanup. For terminal use, see the [TUI guide](docs/TUI.md). Keep transcripts and private paths out of reports.
+
 ## Overview
 
 <p align="center">
